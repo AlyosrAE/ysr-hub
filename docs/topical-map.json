@@ -1,0 +1,960 @@
+{
+  "generatedAt": "2026-11-27T18:20:41.680Z",
+  "brandName": "اليسر الذهبية",
+  "hubTitle": "اليسر الذهبية — Complete Service Guide & Directory",
+  "pagesUrl": "https://alyosrae.github.io/ysr-hub/",
+  "wikiUrl": "https://alyosrae.github.io/ysr-hub/wiki/",
+  "repoUrl": "https://github.com/AlyosrAE/ysr-hub",
+  "officialSiteUrl": "https://alyosr.ae/",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/alyosr.ae",
+    "instagram": "https://www.instagram.com/alyusr_cleaning",
+    "x": "https://x.com/alyosruae",
+    "youtube": "https://www.youtube.com/@alyosrae",
+    "tiktok": "https://www.tiktok.com/@el.yusr_cleaning_uae"
+  },
+  "totals": {
+    "keywords": 92,
+    "publishedRepos": 35,
+    "categories": 6,
+    "targetUrls": 92
+  },
+  "categories": [
+    {
+      "id": "cluster_1_cleaning-dubai",
+      "name": "شركة تنظيف في دبي",
+      "slug": "cleaning-dubai",
+      "intent": "local",
+      "categoryPageUrl": "https://alyosrae.github.io/ysr-hub/cleaning-dubai.html",
+      "primaryTargetUrl": "https://alyosr.ae/services/cleaning-services/dubai/",
+      "relatedTopics": [
+        "أسعار شركة تنظيف في دبي",
+        "أفضل شركة تنظيف في دبي مجربة",
+        "معايير اختيار شركة تنظيف في دبي",
+        "دليل شركة تنظيف في دبي خطوة بخطوة",
+        "الأسئلة الشائعة حول شركة تنظيف في دبي",
+        "مقارنة باقات شركة تنظيف في دبي"
+      ],
+      "guides": [
+        {
+          "keyword": "شركة تنظيف ومكافحة حشرات في الإمارات",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-pest-control-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-pest-control-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-pest-control-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-pest-control-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/"
+        },
+        {
+          "keyword": "شركة اليسر لخدمات التنظيف ومكافحة الحشرات",
+          "status": "PUBLISHED",
+          "repoSlug": "ysr-services-cleaning-pest-control-3",
+          "repoUrl": "https://github.com/semantic-SEO/ysr-services-cleaning-pest-control-3",
+          "pagesUrl": "https://semantic-seo.github.io/ysr-services-cleaning-pest-control-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/ysr-services-cleaning-pest-control-3/wiki",
+          "targetUrl": "https://alyosr.ae/about-us/"
+        },
+        {
+          "keyword": "رقم شركة تنظيف ومكافحة حشرات الإمارات",
+          "status": "PUBLISHED",
+          "repoSlug": "rqm-company-cleaning-pest-control-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/rqm-company-cleaning-pest-control-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/rqm-company-cleaning-pest-control-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/rqm-company-cleaning-pest-control-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/contact-us/"
+        },
+        {
+          "keyword": "شركة تنظيف منازل وفلل في الإمارات",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-home-villa-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-home-villa-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-home-villa-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-home-villa-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/cleaning-services/"
+        },
+        {
+          "keyword": "شركة تنظيف في دبي",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-dubai-3",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-dubai-3",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/cleaning-services/dubai/"
+        },
+        {
+          "keyword": "شركة تنظيف في أبوظبي",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-abudhabi-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-abudhabi-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-abudhabi-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-abudhabi-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة تنظيف في الشارقة",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-sharjah-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-sharjah-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-sharjah-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-sharjah-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "شركة تنظيف كنب ومفروشات في الإمارات",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-sofa-wmfrwshat-uae-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-sofa-wmfrwshat-uae-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-sofa-wmfrwshat-uae-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-sofa-wmfrwshat-uae-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/upholstery-cleaning-services/"
+        },
+        {
+          "keyword": "شركة تنظيف كنب في دبي",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-sofa-dubai-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-sofa-dubai-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-sofa-dubai-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-sofa-dubai-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/upholstery-cleaning-services/dubai/"
+        },
+        {
+          "keyword": "شركة تنظيف كنب في أبوظبي",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-sofa-abudhabi-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-sofa-abudhabi-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-sofa-abudhabi-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-sofa-abudhabi-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/upholstery-cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة تنظيف كنب في الشارقة",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-sofa-sharjah-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-sofa-sharjah-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-sofa-sharjah-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-sofa-sharjah-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/upholstery-cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "شركة مكافحة حشرات في الإمارات",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-uae-2",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-uae-2",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-uae-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-uae-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/"
+        },
+        {
+          "keyword": "شركة مكافحة حشرات في دبي",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-dubai-3",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-dubai-3",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/dubai/"
+        },
+        {
+          "keyword": "شركة مكافحة حشرات في أبوظبي",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-abudhabi-2",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-abudhabi-2",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-abudhabi-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-abudhabi-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة مكافحة حشرات في الشارقة",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-sharjah-3",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-sharjah-3",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/sharjah/"
+        },
+        {
+          "keyword": "شركة مكافحة الصراصير في دبي",
+          "status": "PUBLISHED",
+          "repoSlug": "control-cockroach-dubai-2",
+          "repoUrl": "https://github.com/semantic-SEO/control-cockroach-dubai-2",
+          "pagesUrl": "https://semantic-seo.github.io/control-cockroach-dubai-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/control-cockroach-dubai-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/dubai/topics/cockroach-control/"
+        },
+        {
+          "keyword": "شركة مكافحة بق الفراش في دبي",
+          "status": "PUBLISHED",
+          "repoSlug": "control-bedbug-frash-dubai-2",
+          "repoUrl": "https://github.com/semantic-SEO/control-bedbug-frash-dubai-2",
+          "pagesUrl": "https://semantic-seo.github.io/control-bedbug-frash-dubai-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/control-bedbug-frash-dubai-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/dubai/topics/bed-bug-treatment/"
+        },
+        {
+          "keyword": "شركة مكافحة النمل في دبي",
+          "status": "PUBLISHED",
+          "repoSlug": "control-ants-dubai-2",
+          "repoUrl": "https://github.com/semantic-SEO/control-ants-dubai-2",
+          "pagesUrl": "https://semantic-seo.github.io/control-ants-dubai-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/control-ants-dubai-2/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/dubai/topics/ant-control/"
+        },
+        {
+          "keyword": "شركة مكافحة القوارض والفئران في دبي",
+          "status": "draft",
+          "repoSlug": "control-rodents-fyran-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-rodents-fyran-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/control-rodents-fyran-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-rodents-fyran-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/dubai/topics/rodent-control/"
+        },
+        {
+          "keyword": "شركة مكافحة الصراصير في أبوظبي",
+          "status": "draft",
+          "repoSlug": "control-cockroach-abudhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-cockroach-abudhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/control-cockroach-abudhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-cockroach-abudhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/abu-dhabi/topics/cockroach-control/"
+        },
+        {
+          "keyword": "شركة مكافحة بق الفراش في أبوظبي",
+          "status": "draft",
+          "repoSlug": "control-bedbug-frash-abudhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-bedbug-frash-abudhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/control-bedbug-frash-abudhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-bedbug-frash-abudhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/abu-dhabi/topics/bed-bug-treatment/"
+        },
+        {
+          "keyword": "شركة مكافحة الصراصير في الشارقة",
+          "status": "draft",
+          "repoSlug": "control-cockroach-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-cockroach-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/control-cockroach-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-cockroach-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/sharjah/topics/cockroach-control/"
+        },
+        {
+          "keyword": "شركة مكافحة بق الفراش في الشارقة",
+          "status": "draft",
+          "repoSlug": "control-bedbug-frash-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-bedbug-frash-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/control-bedbug-frash-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-bedbug-frash-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/sharjah/topics/bed-bug-treatment/"
+        },
+        {
+          "keyword": "شركة تنظيف خزانات المياه في الإمارات",
+          "status": "draft",
+          "repoSlug": "cleaning-tanks-water-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-tanks-water-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-tanks-water-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-tanks-water-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/water-tank-cleaning-services/"
+        },
+        {
+          "keyword": "شركة تنظيف خزانات المياه في دبي",
+          "status": "draft",
+          "repoSlug": "cleaning-tanks-water-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-tanks-water-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-tanks-water-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-tanks-water-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/water-tank-cleaning-services/dubai/"
+        },
+        {
+          "keyword": "شركة تنظيف خزانات المياه في أبوظبي",
+          "status": "draft",
+          "repoSlug": "cleaning-tanks-water-abudhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-tanks-water-abudhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-tanks-water-abudhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-tanks-water-abudhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/water-tank-cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة تنظيف خزانات المياه في الشارقة",
+          "status": "draft",
+          "repoSlug": "cleaning-tanks-water-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-tanks-water-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-tanks-water-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-tanks-water-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/water-tank-cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "شركة مكافحة الحمام والطيور في الإمارات",
+          "status": "draft",
+          "repoSlug": "control-hmam-tywr-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-hmam-tywr-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/control-hmam-tywr-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-hmam-tywr-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pigeon-control-services/"
+        },
+        {
+          "keyword": "شركة مكافحة الحمام في دبي",
+          "status": "draft",
+          "repoSlug": "control-hmam-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-hmam-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/control-hmam-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-hmam-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pigeon-control-services/dubai/"
+        },
+        {
+          "keyword": "شركة مكافحة الحمام في أبوظبي",
+          "status": "draft",
+          "repoSlug": "control-hmam-abudhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-hmam-abudhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/control-hmam-abudhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-hmam-abudhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pigeon-control-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة مكافحة الحمام في الشارقة",
+          "status": "draft",
+          "repoSlug": "control-hmam-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-hmam-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/control-hmam-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-hmam-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pigeon-control-services/sharjah/"
+        },
+        {
+          "keyword": "شركة مكافحة الرمة والنمل الأبيض في الإمارات",
+          "status": "draft",
+          "repoSlug": "control-rmh-ants-abyd-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-rmh-ants-abyd-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/control-rmh-ants-abyd-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-rmh-ants-abyd-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/termite-control-services/"
+        },
+        {
+          "keyword": "شركة مكافحة الرمة في دبي",
+          "status": "draft",
+          "repoSlug": "control-rmh-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-rmh-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/control-rmh-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-rmh-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/termite-control-services/dubai/"
+        },
+        {
+          "keyword": "شركة مكافحة الرمة في أبوظبي",
+          "status": "draft",
+          "repoSlug": "control-rmh-abudhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-rmh-abudhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/control-rmh-abudhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-rmh-abudhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/termite-control-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة مكافحة الرمة في الشارقة",
+          "status": "draft",
+          "repoSlug": "control-rmh-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-rmh-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/control-rmh-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-rmh-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/termite-control-services/sharjah/"
+        },
+        {
+          "keyword": "شركة تعقيم وتطهير منازل وشركات في الإمارات",
+          "status": "draft",
+          "repoSlug": "sanitizing-wtthyr-home-companies-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/sanitizing-wtthyr-home-companies-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/sanitizing-wtthyr-home-companies-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/sanitizing-wtthyr-home-companies-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/disinfection-sterilization-services/"
+        },
+        {
+          "keyword": "شركة تعقيم في دبي",
+          "status": "draft",
+          "repoSlug": "sanitizing-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/sanitizing-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/sanitizing-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/sanitizing-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/disinfection-sterilization-services/dubai/"
+        },
+        {
+          "keyword": "شركة تعقيم في أبوظبي",
+          "status": "draft",
+          "repoSlug": "sanitizing-abudhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/sanitizing-abudhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/sanitizing-abudhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/sanitizing-abudhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/disinfection-sterilization-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة تعقيم في الشارقة",
+          "status": "draft",
+          "repoSlug": "sanitizing-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/sanitizing-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/sanitizing-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/sanitizing-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/disinfection-sterilization-services/sharjah/"
+        },
+        {
+          "keyword": "شركة تنظيف واجهات مباني ولوحات إعلانية في الإمارات",
+          "status": "draft",
+          "repoSlug": "cleaning-wajhat-mbany-wlwhat-aalanyh-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-wajhat-mbany-wlwhat-aalanyh-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-wajhat-mbany-wlwhat-aalanyh-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-wajhat-mbany-wlwhat-aalanyh-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/signboard-facade-cleaning-services/"
+        },
+        {
+          "keyword": "شركة تنظيف واجهات زجاج في دبي",
+          "status": "draft",
+          "repoSlug": "cleaning-wajhat-zjaj-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-wajhat-zjaj-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-wajhat-zjaj-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-wajhat-zjaj-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/signboard-facade-cleaning-services/dubai/"
+        },
+        {
+          "keyword": "شركة تنظيف واجهات في أبوظبي",
+          "status": "draft",
+          "repoSlug": "cleaning-wajhat-abudhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-wajhat-abudhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-wajhat-abudhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-wajhat-abudhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/signboard-facade-cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "شركة تنظيف واجهات في الشارقة",
+          "status": "draft",
+          "repoSlug": "cleaning-wajhat-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-wajhat-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-wajhat-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-wajhat-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/signboard-facade-cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "شركة تنظيف في العين",
+          "status": "draft",
+          "repoSlug": "cleaning-alain-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-alain-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-alain-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-alain-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/cleaning-services/abu-dhabi/al-ain/"
+        },
+        {
+          "keyword": "شركة مكافحة حشرات في العين",
+          "status": "draft",
+          "repoSlug": "pest-control-alain-3",
+          "repoUrl": "https://github.com/AlyosrAE/pest-control-alain-3",
+          "pagesUrl": "https://alyosrae.github.io/pest-control-alain-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/pest-control-alain-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/abu-dhabi/al-ain/"
+        },
+        {
+          "keyword": "شركة مكافحة الرمة في العين",
+          "status": "draft",
+          "repoSlug": "control-rmh-alain-3",
+          "repoUrl": "https://github.com/AlyosrAE/control-rmh-alain-3",
+          "pagesUrl": "https://alyosrae.github.io/control-rmh-alain-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/control-rmh-alain-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/termite-control-services/abu-dhabi/al-ain/"
+        },
+        {
+          "keyword": "شركة تنظيف في البرشاء دبي",
+          "status": "draft",
+          "repoSlug": "cleaning-brsha-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-brsha-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-brsha-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-brsha-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/cleaning-services/dubai/al-barsha/"
+        },
+        {
+          "keyword": "شركة مكافحة حشرات في البرشاء دبي",
+          "status": "draft",
+          "repoSlug": "pest-control-brsha-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/pest-control-brsha-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/pest-control-brsha-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/pest-control-brsha-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/pest-control-services/dubai/al-barsha/"
+        },
+        {
+          "keyword": "شركة تنظيف في الخليج التجاري دبي",
+          "status": "draft",
+          "repoSlug": "cleaning-khlyj-tjary-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-khlyj-tjary-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-khlyj-tjary-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-khlyj-tjary-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/cleaning-services/dubai/business-bay/"
+        },
+        {
+          "keyword": "خدمات التنظيف ومكافحة الحشرات الإمارات",
+          "status": "PUBLISHED",
+          "repoSlug": "services-cleaning-pest-control-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/services-cleaning-pest-control-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/services-cleaning-pest-control-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/services-cleaning-pest-control-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/services/"
+        }
+      ]
+    },
+    {
+      "id": "cluster_2_pest-control-dubai",
+      "name": "pest control dubai",
+      "slug": "pest-control-dubai",
+      "intent": "local",
+      "categoryPageUrl": "https://alyosrae.github.io/ysr-hub/pest-control-dubai.html",
+      "primaryTargetUrl": "https://alyosr.ae/en/services/pest-control-services/dubai/",
+      "relatedTopics": [
+        "أسعار pest control dubai",
+        "أفضل pest control dubai مجربة",
+        "معايير اختيار pest control dubai",
+        "دليل pest control dubai خطوة بخطوة",
+        "الأسئلة الشائعة حول pest control dubai",
+        "مقارنة باقات pest control dubai"
+      ],
+      "guides": [
+        {
+          "keyword": "cleaning and pest control company uae",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-and-pest-control-company-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-and-pest-control-company-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-and-pest-control-company-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-and-pest-control-company-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/"
+        },
+        {
+          "keyword": "cleaning and pest control services uae",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-and-pest-control-services-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-and-pest-control-services-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-and-pest-control-services-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-and-pest-control-services-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/"
+        },
+        {
+          "keyword": "pest control and cleaning prices uae",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-and-cleaning-prices-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-and-cleaning-prices-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-and-cleaning-prices-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-and-cleaning-prices-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/pricing/"
+        },
+        {
+          "keyword": "emergency pest control and cleaning uae",
+          "status": "PUBLISHED",
+          "repoSlug": "emergency-pest-control-and-cleaning-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/emergency-pest-control-and-cleaning-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/emergency-pest-control-and-cleaning-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/emergency-pest-control-and-cleaning-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/emergency-services/"
+        },
+        {
+          "keyword": "pest control services uae",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-services-uae-2",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-services-uae-2",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-services-uae-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-services-uae-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pest-control-services/"
+        },
+        {
+          "keyword": "pest control dubai",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-dubai-4",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-dubai-4",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-dubai-4/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-dubai-4/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pest-control-services/dubai/"
+        },
+        {
+          "keyword": "pest control abu dhabi",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-abu-dhabi-2",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-abu-dhabi-2",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-abu-dhabi-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-abu-dhabi-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pest-control-services/abu-dhabi/"
+        },
+        {
+          "keyword": "pest control sharjah",
+          "status": "PUBLISHED",
+          "repoSlug": "pest-control-sharjah-4",
+          "repoUrl": "https://github.com/semantic-SEO/pest-control-sharjah-4",
+          "pagesUrl": "https://semantic-seo.github.io/pest-control-sharjah-4/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/pest-control-sharjah-4/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pest-control-services/sharjah/"
+        },
+        {
+          "keyword": "pigeon and bird control uae",
+          "status": "draft",
+          "repoSlug": "pigeon-and-bird-control-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/pigeon-and-bird-control-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/pigeon-and-bird-control-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/pigeon-and-bird-control-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pigeon-control-services/"
+        },
+        {
+          "keyword": "pigeon control dubai",
+          "status": "draft",
+          "repoSlug": "pigeon-control-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/pigeon-control-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/pigeon-control-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/pigeon-control-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pigeon-control-services/dubai/"
+        },
+        {
+          "keyword": "pigeon control abu dhabi",
+          "status": "draft",
+          "repoSlug": "pigeon-control-abu-dhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/pigeon-control-abu-dhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/pigeon-control-abu-dhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/pigeon-control-abu-dhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pigeon-control-services/abu-dhabi/"
+        },
+        {
+          "keyword": "pigeon control sharjah",
+          "status": "draft",
+          "repoSlug": "pigeon-control-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/pigeon-control-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/pigeon-control-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/pigeon-control-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/pigeon-control-services/sharjah/"
+        },
+        {
+          "keyword": "termite control services uae",
+          "status": "draft",
+          "repoSlug": "termite-control-services-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/termite-control-services-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/termite-control-services-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/termite-control-services-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/termite-control-services/"
+        },
+        {
+          "keyword": "termite control dubai",
+          "status": "draft",
+          "repoSlug": "termite-control-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/termite-control-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/termite-control-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/termite-control-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/termite-control-services/dubai/"
+        },
+        {
+          "keyword": "termite control abu dhabi",
+          "status": "draft",
+          "repoSlug": "termite-control-abu-dhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/termite-control-abu-dhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/termite-control-abu-dhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/termite-control-abu-dhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/termite-control-services/abu-dhabi/"
+        },
+        {
+          "keyword": "termite control sharjah",
+          "status": "draft",
+          "repoSlug": "termite-control-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/termite-control-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/termite-control-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/termite-control-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/termite-control-services/sharjah/"
+        },
+        {
+          "keyword": "أسعار مكافحة الحشرات في دبي",
+          "status": "draft",
+          "repoSlug": "prices-pest-control-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/prices-pest-control-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/prices-pest-control-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/prices-pest-control-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/blog/pest-control-cost-dubai-2025/"
+        },
+        {
+          "keyword": "dubai pest control pricing municipality guide",
+          "status": "draft",
+          "repoSlug": "dubai-pest-control-pricing-municipality-guide-3",
+          "repoUrl": "https://github.com/AlyosrAE/dubai-pest-control-pricing-municipality-guide-3",
+          "pagesUrl": "https://alyosrae.github.io/dubai-pest-control-pricing-municipality-guide-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/dubai-pest-control-pricing-municipality-guide-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/blog/dubai-pest-control-pricing-municipality-guide-2026/"
+        }
+      ]
+    },
+    {
+      "id": "cluster_3_sofa-cleaning-dubai",
+      "name": "sofa cleaning dubai",
+      "slug": "sofa-cleaning-dubai",
+      "intent": "local",
+      "categoryPageUrl": "https://alyosrae.github.io/ysr-hub/sofa-cleaning-dubai.html",
+      "primaryTargetUrl": "https://alyosr.ae/en/services/upholstery-cleaning-services/dubai/",
+      "relatedTopics": [
+        "أسعار sofa cleaning dubai",
+        "أفضل sofa cleaning dubai مجربة",
+        "معايير اختيار sofa cleaning dubai",
+        "دليل sofa cleaning dubai خطوة بخطوة",
+        "الأسئلة الشائعة حول sofa cleaning dubai",
+        "مقارنة باقات sofa cleaning dubai"
+      ],
+      "guides": [
+        {
+          "keyword": "cleaning services uae",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-services-uae-3",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-services-uae-3",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-services-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-services-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/cleaning-services/"
+        },
+        {
+          "keyword": "cleaning services dubai",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-services-dubai-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-services-dubai-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-services-dubai-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-services-dubai-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/cleaning-services/dubai/"
+        },
+        {
+          "keyword": "cleaning services abu dhabi",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-services-abu-dhabi-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-services-abu-dhabi-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-services-abu-dhabi-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-services-abu-dhabi-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "cleaning services sharjah",
+          "status": "PUBLISHED",
+          "repoSlug": "cleaning-services-sharjah-2",
+          "repoUrl": "https://github.com/semantic-SEO/cleaning-services-sharjah-2",
+          "pagesUrl": "https://semantic-seo.github.io/cleaning-services-sharjah-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/cleaning-services-sharjah-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "upholstery and sofa cleaning uae",
+          "status": "PUBLISHED",
+          "repoSlug": "upholstery-and-sofa-cleaning-uae-2",
+          "repoUrl": "https://github.com/semantic-SEO/upholstery-and-sofa-cleaning-uae-2",
+          "pagesUrl": "https://semantic-seo.github.io/upholstery-and-sofa-cleaning-uae-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/upholstery-and-sofa-cleaning-uae-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/upholstery-cleaning-services/"
+        },
+        {
+          "keyword": "sofa cleaning dubai",
+          "status": "PUBLISHED",
+          "repoSlug": "sofa-cleaning-dubai-2",
+          "repoUrl": "https://github.com/semantic-SEO/sofa-cleaning-dubai-2",
+          "pagesUrl": "https://semantic-seo.github.io/sofa-cleaning-dubai-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/sofa-cleaning-dubai-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/upholstery-cleaning-services/dubai/"
+        },
+        {
+          "keyword": "sofa cleaning abu dhabi",
+          "status": "PUBLISHED",
+          "repoSlug": "sofa-cleaning-abu-dhabi-2",
+          "repoUrl": "https://github.com/semantic-SEO/sofa-cleaning-abu-dhabi-2",
+          "pagesUrl": "https://semantic-seo.github.io/sofa-cleaning-abu-dhabi-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/sofa-cleaning-abu-dhabi-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/upholstery-cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "sofa cleaning sharjah",
+          "status": "PUBLISHED",
+          "repoSlug": "sofa-cleaning-sharjah-2",
+          "repoUrl": "https://github.com/semantic-SEO/sofa-cleaning-sharjah-2",
+          "pagesUrl": "https://semantic-seo.github.io/sofa-cleaning-sharjah-2/",
+          "wikiUrl": "https://github-wiki-see.page/m/semantic-SEO/sofa-cleaning-sharjah-2/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/upholstery-cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "water tank cleaning uae",
+          "status": "draft",
+          "repoSlug": "water-tank-cleaning-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/water-tank-cleaning-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/water-tank-cleaning-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/water-tank-cleaning-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/water-tank-cleaning-services/"
+        },
+        {
+          "keyword": "water tank cleaning dubai",
+          "status": "draft",
+          "repoSlug": "water-tank-cleaning-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/water-tank-cleaning-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/water-tank-cleaning-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/water-tank-cleaning-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/water-tank-cleaning-services/dubai/"
+        },
+        {
+          "keyword": "water tank cleaning abu dhabi",
+          "status": "draft",
+          "repoSlug": "water-tank-cleaning-abu-dhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/water-tank-cleaning-abu-dhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/water-tank-cleaning-abu-dhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/water-tank-cleaning-abu-dhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/water-tank-cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "water tank cleaning sharjah",
+          "status": "draft",
+          "repoSlug": "water-tank-cleaning-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/water-tank-cleaning-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/water-tank-cleaning-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/water-tank-cleaning-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/water-tank-cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "facade and signboard cleaning uae",
+          "status": "draft",
+          "repoSlug": "facade-and-signboard-cleaning-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/facade-and-signboard-cleaning-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/facade-and-signboard-cleaning-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/facade-and-signboard-cleaning-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/signboard-facade-cleaning-services/"
+        },
+        {
+          "keyword": "facade cleaning dubai",
+          "status": "draft",
+          "repoSlug": "facade-cleaning-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/facade-cleaning-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/facade-cleaning-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/facade-cleaning-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/signboard-facade-cleaning-services/dubai/"
+        },
+        {
+          "keyword": "facade cleaning abu dhabi",
+          "status": "draft",
+          "repoSlug": "facade-cleaning-abu-dhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/facade-cleaning-abu-dhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/facade-cleaning-abu-dhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/facade-cleaning-abu-dhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/signboard-facade-cleaning-services/abu-dhabi/"
+        },
+        {
+          "keyword": "facade cleaning sharjah",
+          "status": "draft",
+          "repoSlug": "facade-cleaning-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/facade-cleaning-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/facade-cleaning-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/facade-cleaning-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/signboard-facade-cleaning-services/sharjah/"
+        },
+        {
+          "keyword": "دليل تنظيف المنازل في دبي",
+          "status": "draft",
+          "repoSlug": "guide-cleaning-home-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/guide-cleaning-home-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/guide-cleaning-home-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/guide-cleaning-home-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/blog/complete-guide-home-cleaning-dubai/"
+        }
+      ]
+    },
+    {
+      "id": "cluster_4_tkhls-bedbug-frash-dubai",
+      "name": "التخلص من بق الفراش في دبي",
+      "slug": "tkhls-bedbug-frash-dubai",
+      "intent": "local",
+      "categoryPageUrl": "https://alyosrae.github.io/ysr-hub/tkhls-bedbug-frash-dubai.html",
+      "primaryTargetUrl": "https://alyosr.ae/blog/what-to-do-bed-bugs-dubai/",
+      "relatedTopics": [
+        "أسعار التخلص من بق الفراش في دبي",
+        "أفضل التخلص من بق الفراش في دبي مجربة",
+        "معايير اختيار التخلص من بق الفراش في دبي",
+        "دليل التخلص من بق الفراش في دبي خطوة بخطوة",
+        "الأسئلة الشائعة حول التخلص من بق الفراش في دبي",
+        "مقارنة باقات التخلص من بق الفراش في دبي"
+      ],
+      "guides": [
+        {
+          "keyword": "disinfection services dubai",
+          "status": "draft",
+          "repoSlug": "disinfection-services-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/disinfection-services-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/disinfection-services-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/disinfection-services-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/disinfection-sterilization-services/dubai/"
+        },
+        {
+          "keyword": "التخلص من بق الفراش في دبي",
+          "status": "draft",
+          "repoSlug": "tkhls-bedbug-frash-dubai-3",
+          "repoUrl": "https://github.com/AlyosrAE/tkhls-bedbug-frash-dubai-3",
+          "pagesUrl": "https://alyosrae.github.io/tkhls-bedbug-frash-dubai-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/tkhls-bedbug-frash-dubai-3/wiki",
+          "targetUrl": "https://alyosr.ae/blog/what-to-do-bed-bugs-dubai/"
+        }
+      ]
+    },
+    {
+      "id": "cluster_5_alaj-ants-abyd-bna-uae",
+      "name": "علاج النمل الأبيض قبل البناء في الإمارات",
+      "slug": "alaj-ants-abyd-bna-uae",
+      "intent": "local",
+      "categoryPageUrl": "https://alyosrae.github.io/ysr-hub/alaj-ants-abyd-bna-uae.html",
+      "primaryTargetUrl": "https://alyosr.ae/blog/pre-construction-termite-soil-treatment-uae/",
+      "relatedTopics": [
+        "أسعار علاج النمل الأبيض قبل البناء في الإمارات",
+        "أفضل علاج النمل الأبيض قبل البناء في الإمارات مجربة",
+        "معايير اختيار علاج النمل الأبيض قبل البناء في الإمارات",
+        "دليل علاج النمل الأبيض قبل البناء في الإمارات خطوة بخطوة",
+        "الأسئلة الشائعة حول علاج النمل الأبيض قبل البناء في الإمارات",
+        "مقارنة باقات علاج النمل الأبيض قبل البناء في الإمارات"
+      ],
+      "guides": [
+        {
+          "keyword": "disinfection and sterilization services uae",
+          "status": "draft",
+          "repoSlug": "disinfection-and-sterilization-services-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/disinfection-and-sterilization-services-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/disinfection-and-sterilization-services-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/disinfection-and-sterilization-services-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/disinfection-sterilization-services/"
+        },
+        {
+          "keyword": "تنظيف خزانات المياه البلاستيكية والخرسانية",
+          "status": "draft",
+          "repoSlug": "cleaning-tanks-water-blastykyh-khrsanyh-3",
+          "repoUrl": "https://github.com/AlyosrAE/cleaning-tanks-water-blastykyh-khrsanyh-3",
+          "pagesUrl": "https://alyosrae.github.io/cleaning-tanks-water-blastykyh-khrsanyh-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/cleaning-tanks-water-blastykyh-khrsanyh-3/wiki",
+          "targetUrl": "https://alyosr.ae/blog/tanks-washing-plastic-concrete-uae-guide/"
+        },
+        {
+          "keyword": "علاج النمل الأبيض قبل البناء في الإمارات",
+          "status": "draft",
+          "repoSlug": "alaj-ants-abyd-bna-uae-3",
+          "repoUrl": "https://github.com/AlyosrAE/alaj-ants-abyd-bna-uae-3",
+          "pagesUrl": "https://alyosrae.github.io/alaj-ants-abyd-bna-uae-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/alaj-ants-abyd-bna-uae-3/wiki",
+          "targetUrl": "https://alyosr.ae/blog/pre-construction-termite-soil-treatment-uae/"
+        }
+      ]
+    },
+    {
+      "id": "cluster_6_disinfection-services-sh",
+      "name": "disinfection services sharjah",
+      "slug": "disinfection-services-sharjah",
+      "intent": "commercial",
+      "categoryPageUrl": "https://alyosrae.github.io/ysr-hub/disinfection-services-sharjah.html",
+      "primaryTargetUrl": "https://alyosr.ae/en/services/disinfection-sterilization-services/sharjah/",
+      "relatedTopics": [
+        "أسعار disinfection services sharjah",
+        "أفضل disinfection services sharjah مجربة",
+        "معايير اختيار disinfection services sharjah",
+        "دليل disinfection services sharjah خطوة بخطوة",
+        "الأسئلة الشائعة حول disinfection services sharjah",
+        "مقارنة باقات disinfection services sharjah"
+      ],
+      "guides": [
+        {
+          "keyword": "disinfection services abu dhabi",
+          "status": "draft",
+          "repoSlug": "disinfection-services-abu-dhabi-3",
+          "repoUrl": "https://github.com/AlyosrAE/disinfection-services-abu-dhabi-3",
+          "pagesUrl": "https://alyosrae.github.io/disinfection-services-abu-dhabi-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/disinfection-services-abu-dhabi-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/disinfection-sterilization-services/abu-dhabi/"
+        },
+        {
+          "keyword": "disinfection services sharjah",
+          "status": "draft",
+          "repoSlug": "disinfection-services-sharjah-3",
+          "repoUrl": "https://github.com/AlyosrAE/disinfection-services-sharjah-3",
+          "pagesUrl": "https://alyosrae.github.io/disinfection-services-sharjah-3/",
+          "wikiUrl": "https://github-wiki-see.page/m/AlyosrAE/disinfection-services-sharjah-3/wiki",
+          "targetUrl": "https://alyosr.ae/en/services/disinfection-sterilization-services/sharjah/"
+        }
+      ]
+    }
+  ]
+}
